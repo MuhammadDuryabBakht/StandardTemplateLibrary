@@ -1,0 +1,1 @@
+// Eveything same but in multi-map you can use duplicate keys, in map keys must be unique but in this this restriction is over
